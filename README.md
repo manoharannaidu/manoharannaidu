@@ -1,7 +1,3 @@
-# 💫 About Me:
-🔭 **I’m currently working on:**  <br>- Advent of Code challenges in R for fun and problem-solving practice.  <br>- Developing custom RAG solutions and ML Ops pipelines.  <br><br>🌱 **I’m currently learning:**  <br>- Advanced fine-tuning techniques for LLMs.  <br>- Leveraging cloud-based AI tools for scalable model training and deployment.  <br>- The intersection of AI and visualization for storytelling. <br>- Pursuing my masters at Georgia Tech <br><br>💬 **Ask me about:**  <br>- Implementing ML pipelines and automation in the cloud.  <br>- Statistical modeling and real-world applications in Pharma and BFSI.  
-
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/naidumanoharan/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/manohnaidu) 
 
